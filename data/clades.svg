@@ -1,148 +1,154 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="d3-component" viewBox="-70 0 1830 1950" style="font-family: sans-serif; font-size: 1.25rem;" width="2000" height="2000"><path fill="none" stroke="#ccc" stroke-width="3px" d="M 150 1608.75
-              C 75 1608.75,
-                75 1652.0833333333335,
-                0 1652.0833333333335"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 150 1695.4166666666667
-              C 75 1695.4166666666667,
-                75 1652.0833333333335,
-                0 1652.0833333333335"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 300 1522.0833333333335
-              C 225 1522.0833333333335,
-                225 1608.75,
-                150 1608.75"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 300 1608.75
-              C 225 1608.75,
-                225 1608.75,
-                150 1608.75"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 300 1695.4166666666667
-              C 225 1695.4166666666667,
-                225 1608.75,
-                150 1608.75"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 450 1435.4166666666667
-              C 375 1435.4166666666667,
-                375 1522.0833333333335,
-                300 1522.0833333333335"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 450 1522.0833333333335
-              C 375 1522.0833333333335,
-                375 1522.0833333333335,
-                300 1522.0833333333335"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 450 1608.75
-              C 375 1608.75,
-                375 1522.0833333333335,
-                300 1522.0833333333335"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 600 1007.5
-              C 525 1007.5,
-                525 1435.4166666666667,
-                450 1435.4166666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 600 1094.1666666666667
-              C 525 1094.1666666666667,
-                525 1435.4166666666667,
-                450 1435.4166666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 600 1435.4166666666667
-              C 525 1435.4166666666667,
-                525 1435.4166666666667,
-                450 1435.4166666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 600 1776.6666666666667
-              C 525 1776.6666666666667,
-                525 1435.4166666666667,
-                450 1435.4166666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 600 1863.3333333333335
-              C 525 1863.3333333333335,
-                525 1435.4166666666667,
-                450 1435.4166666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 585
-              C 675 585,
-                675 1094.1666666666667,
-                600 1094.1666666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 877.5
-              C 675 877.5,
-                675 1094.1666666666667,
-                600 1094.1666666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 1300
-              C 675 1300,
-                675 1094.1666666666667,
-                600 1094.1666666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 1451.6666666666667
-              C 675 1451.6666666666667,
-                675 1094.1666666666667,
-                600 1094.1666666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 1603.3333333333335
-              C 675 1603.3333333333335,
-                675 1094.1666666666667,
-                600 1094.1666666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 1776.6666666666667
-              C 675 1776.6666666666667,
-                675 1776.6666666666667,
-                600 1776.6666666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 585
-              C 825 585,
-                825 585,
-                750 585"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 877.5
-              C 825 877.5,
-                825 877.5,
-                750 877.5"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 1170
-              C 825 1170,
-                825 1300,
-                750 1300"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 1256.6666666666667
-              C 825 1256.6666666666667,
-                825 1300,
-                750 1300"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 1343.3333333333335
-              C 825 1343.3333333333335,
-                825 1300,
-                750 1300"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 1430
-              C 825 1430,
-                825 1300,
-                750 1300"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 1603.3333333333335
-              C 825 1603.3333333333335,
-                825 1603.3333333333335,
-                750 1603.3333333333335"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 173.33333333333334
-              C 975 173.33333333333334,
-                975 585,
-                900 585"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 433.33333333333337
-              C 975 433.33333333333337,
-                975 585,
-                900 585"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 520
-              C 975 520,
-                975 585,
-                900 585"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 606.6666666666667
-              C 975 606.6666666666667,
-                975 585,
-                900 585"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 823.3333333333334
-              C 975 823.3333333333334,
-                975 585,
-                900 585"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 910
-              C 975 910,
-                975 585,
-                900 585"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 996.6666666666667
-              C 975 996.6666666666667,
-                975 585,
-                900 585"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 1170
-              C 975 1170,
-                975 1170,
-                900 1170"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 1343.3333333333335
-              C 975 1343.3333333333335,
-                975 1343.3333333333335,
-                900 1343.3333333333335"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 1603.3333333333335
-              C 975 1603.3333333333335,
-                975 1603.3333333333335,
-                900 1603.3333333333335"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 86.66666666666667
-              C 1125 86.66666666666667,
-                1125 173.33333333333334,
-                1050 173.33333333333334"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 173.33333333333334
-              C 1125 173.33333333333334,
-                1125 173.33333333333334,
-                1050 173.33333333333334"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 260
-              C 1125 260,
-                1125 173.33333333333334,
-                1050 173.33333333333334"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 433.33333333333337
-              C 1125 433.33333333333337,
-                1125 433.33333333333337,
-                1050 433.33333333333337"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 606.6666666666667
-              C 1125 606.6666666666667,
-                1125 606.6666666666667,
-                1050 606.6666666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 780
-              C 1125 780,
-                1125 823.3333333333334,
-                1050 823.3333333333334"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 866.6666666666667
-              C 1125 866.6666666666667,
-                1125 823.3333333333334,
-                1050 823.3333333333334"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 1343.3333333333335
-              C 1125 1343.3333333333335,
-                1125 1343.3333333333335,
-                1050 1343.3333333333335"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 1603.3333333333335
-              C 1125 1603.3333333333335,
-                1125 1603.3333333333335,
-                1050 1603.3333333333335"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1350 86.66666666666667
-              C 1275 86.66666666666667,
-                1275 86.66666666666667,
-                1200 86.66666666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1350 433.33333333333337
-              C 1275 433.33333333333337,
-                1275 433.33333333333337,
-                1200 433.33333333333337"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1500 86.66666666666667
-              C 1425 86.66666666666667,
-                1425 86.66666666666667,
-                1350 86.66666666666667"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1650 86.66666666666667
-              C 1575 86.66666666666667,
-                1575 86.66666666666667,
-                1500 86.66666666666667"></path><g transform="translate(50,50)"></g><g class="node" transform="translate(0, 1652.0833740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(215, 215, 215); stroke: rgb(186, 186, 186);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">19A (B)</text></g><g class="node" transform="translate(150, 1608.75)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(198, 198, 198); stroke: rgb(171, 171, 171);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">20A (B.1)</text></g><g class="node" transform="translate(150, 1695.4166259765625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(137, 137, 137); stroke: rgb(119, 119, 119);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700"></text></g><g class="node" transform="translate(300, 1522.0833740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(189, 189, 189); stroke: rgb(164, 164, 164);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">20B (B.1.1)</text></g><g class="node" transform="translate(300, 1608.75)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(69, 64, 212); stroke: rgb(60, 56, 183);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">21A (Delta, B.1.617.2)</text></g><g class="node" transform="translate(300, 1695.4166259765625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(137, 137, 137); stroke: rgb(119, 119, 119);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700"></text></g><g class="node" transform="translate(450, 1435.4166259765625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(135, 198, 127); stroke: rgb(117, 171, 110);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">21M (Omicron, B.1.1.529)</text></g><g class="node" transform="translate(450, 1522.0833740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(84, 35, 186); stroke: rgb(73, 31, 161);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">20I (Alpha, B.1.1.7)</text></g><g class="node" transform="translate(450, 1608.75)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(137, 137, 137); stroke: rgb(119, 119, 119);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700"></text></g><g class="node" transform="translate(600, 1007.5)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(189, 189, 189); stroke: rgb(164, 164, 164);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">21K (Omicron, BA.1)</text></g><g class="node" transform="translate(600, 1094.1666259765625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(125, 194, 140); stroke: rgb(108, 169, 121);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">21L (Omicron, BA.2)</text></g><g class="node" transform="translate(600, 1435.4166259765625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(189, 189, 189); stroke: rgb(164, 164, 164);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">22A (BA.4)</text></g><g class="node" transform="translate(600, 1776.6666259765625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(159, 203, 104); stroke: rgb(138, 176, 90);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">22B (BA.5)</text></g><g class="node" transform="translate(600, 1863.3333740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(159, 203, 104); stroke: rgb(138, 176, 90);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">25I (BA.3.2)</text></g><g class="node" transform="translate(750, 585)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(242, 85, 45); stroke: rgb(210, 74, 39);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">23I (BA.2.86)</text></g><g class="node" transform="translate(750, 877.5)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(246, 191, 58); stroke: rgb(213, 166, 50);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">22D (BA.2.75)</text></g><g class="node" transform="translate(750, 1300)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(208, 200, 75); stroke: rgb(181, 173, 65);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">22F (XBB)</text></g><g class="node" transform="translate(750, 1451.6666259765625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(208, 200, 75); stroke: rgb(181, 173, 65);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">22C (BA.2.12.1)</text></g><g class="node" transform="translate(750, 1603.3333740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(0, 82, 117); stroke: rgb(0, 71, 101);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24D (XDV)</text></g><g class="node" transform="translate(750, 1776.6666259765625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(174, 213, 126); stroke: rgb(151, 184, 109);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">22E (BQ.1)</text></g><g class="node" transform="translate(900, 585)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(238, 64, 41); stroke: rgb(207, 56, 35);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24A (JN.1)</text></g><g class="node" transform="translate(900, 877.5)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(237, 183, 64); stroke: rgb(206, 158, 56);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">23C (CH.1.1)</text></g><g class="node" transform="translate(900, 1170)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(218, 208, 102); stroke: rgb(189, 181, 88);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">23A (XBB.1.5)</text></g><g class="node" transform="translate(900, 1256.6666259765625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(218, 208, 102); stroke: rgb(189, 181, 88);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">23B (XBB.1.16)</text></g><g class="node" transform="translate(900, 1343.3333740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(218, 208, 102); stroke: rgb(189, 181, 88);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">23D (XBB.1.9)</text></g><g class="node" transform="translate(900, 1430)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(218, 208, 102); stroke: rgb(189, 181, 88);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">23E (XBB.2.3)</text></g><g class="node" transform="translate(900, 1603.3333740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(56, 112, 146); stroke: rgb(48, 97, 127);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">25B (NB.1.8.1)</text></g><g class="node" transform="translate(1050, 173.3333282470703)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(175, 42, 10); stroke: rgb(152, 36, 8);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24B (JN.1.11.1)</text></g><g class="node" transform="translate(1050, 433.3333435058594)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 59, 52); stroke: rgb(227, 51, 45);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24H (LF.7)</text></g><g class="node" transform="translate(1050, 520)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 72, 67); stroke: rgb(231, 62, 58);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">24I (MV.1)</text></g><g class="node" transform="translate(1050, 606.6666870117188)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 99, 92); stroke: rgb(231, 86, 80);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">25A (LP.8.1)</text></g><g class="node" transform="translate(1050, 823.3333129882812)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 131, 120); stroke: rgb(237, 114, 104);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">25C (XFG)</text></g><g class="node" transform="translate(1050, 910)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 183, 175); stroke: rgb(237, 158, 152);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">25G (XFC)</text></g><g class="node" transform="translate(1050, 996.6666870117188)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 221, 216); stroke: rgb(237, 192, 187);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">25H (XFJ)</text></g><g class="node" transform="translate(1050, 1170)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(228, 217, 128); stroke: rgb(197, 188, 111);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">23G (XBB.1.5.70)</text></g><g class="node" transform="translate(1050, 1343.3333740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(228, 217, 128); stroke: rgb(197, 188, 111);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">23F (EG.5.1)</text></g><g class="node" transform="translate(1050, 1603.3333740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(95, 144, 177); stroke: rgb(82, 125, 154);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">26C (PQ.16.1.1)</text></g><g class="node" transform="translate(1200, 86.66666412353516)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(194, 48, 10); stroke: rgb(169, 42, 8);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24C (KP.3)</text></g><g class="node" transform="translate(1200, 173.3333282470703)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(194, 48, 10); stroke: rgb(169, 42, 8);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">24F (XEC)</text></g><g class="node" transform="translate(1200, 260)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(194, 48, 10); stroke: rgb(169, 42, 8);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">24G (KP.2.3)</text></g><g class="node" transform="translate(1200, 433.3333435058594)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(241, 93, 79); stroke: rgb(209, 81, 69);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">25E (PY.1)</text></g><g class="node" transform="translate(1200, 606.6666870117188)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 132, 119); stroke: rgb(225, 115, 103);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">25F (NW.1.2)</text></g><g class="node" transform="translate(1200, 780)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 146, 134); stroke: rgb(226, 127, 116);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26A (XFG.1.1)</text></g><g class="node" transform="translate(1200, 866.6666870117188)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 187, 179); stroke: rgb(229, 162, 156);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26B (XFG.3.4.1)</text></g><g class="node" transform="translate(1200, 1343.3333740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(236, 226, 152); stroke: rgb(205, 196, 132);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">23H (HK.3)</text></g><g class="node" transform="translate(1200, 1603.3333740234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(131, 178, 208); stroke: rgb(114, 155, 181);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26E (RK.1)</text></g><g class="node" transform="translate(1350, 86.66666412353516)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(214, 55, 9); stroke: rgb(185, 47, 7);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24E (KP.3.1.1)</text></g><g class="node" transform="translate(1350, 433.3333435058594)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(247, 85, 75); stroke: rgb(214, 74, 65);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26D (RF.5)</text></g><g class="node" transform="translate(1500, 86.66666412353516)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(234, 61, 6); stroke: rgb(203, 53, 6);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">25D (MC.10.2.1)</text></g><g class="node" transform="translate(1650, 86.66666412353516)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(253, 69, 4); stroke: rgb(220, 60, 4);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26F (PJ.2.1)</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" class="d3-component" viewBox="-70 0 1830 1950" style="font-family: sans-serif; font-size: 1.25rem;" width="2000" height="2000"><path fill="none" stroke="#ccc" stroke-width="3px" d="M 150 1604.2151162790697
+              C 75 1604.2151162790697,
+                75 1649.5639534883721,
+                0 1649.5639534883721"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 150 1694.9127906976744
+              C 75 1694.9127906976744,
+                75 1649.5639534883721,
+                0 1649.5639534883721"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 300 1513.5174418604652
+              C 225 1513.5174418604652,
+                225 1604.2151162790697,
+                150 1604.2151162790697"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 300 1604.2151162790697
+              C 225 1604.2151162790697,
+                225 1604.2151162790697,
+                150 1604.2151162790697"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 300 1694.9127906976744
+              C 225 1694.9127906976744,
+                225 1604.2151162790697,
+                150 1604.2151162790697"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 450 1422.8197674418604
+              C 375 1422.8197674418604,
+                375 1513.5174418604652,
+                300 1513.5174418604652"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 450 1513.5174418604652
+              C 375 1513.5174418604652,
+                375 1513.5174418604652,
+                300 1513.5174418604652"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 450 1604.2151162790697
+              C 375 1604.2151162790697,
+                375 1513.5174418604652,
+                300 1513.5174418604652"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 600 986.3372093023255
+              C 525 986.3372093023255,
+                525 1422.8197674418604,
+                450 1422.8197674418604"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 600 1077.03488372093
+              C 525 1077.03488372093,
+                525 1422.8197674418604,
+                450 1422.8197674418604"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 600 1422.8197674418604
+              C 525 1422.8197674418604,
+                525 1422.8197674418604,
+                450 1422.8197674418604"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 600 1768.6046511627906
+              C 525 1768.6046511627906,
+                525 1422.8197674418604,
+                450 1422.8197674418604"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 600 1859.3023255813953
+              C 525 1859.3023255813953,
+                525 1422.8197674418604,
+                450 1422.8197674418604"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 566.8604651162791
+              C 675 566.8604651162791,
+                675 1077.03488372093,
+                600 1077.03488372093"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 850.2906976744185
+              C 675 850.2906976744185,
+                675 1077.03488372093,
+                600 1077.03488372093"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 1269.7674418604652
+              C 675 1269.7674418604652,
+                675 1077.03488372093,
+                600 1077.03488372093"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 1428.4883720930231
+              C 675 1428.4883720930231,
+                675 1077.03488372093,
+                600 1077.03488372093"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 1587.2093023255813
+              C 675 1587.2093023255813,
+                675 1077.03488372093,
+                600 1077.03488372093"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 750 1768.6046511627906
+              C 675 1768.6046511627906,
+                675 1768.6046511627906,
+                600 1768.6046511627906"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 566.8604651162791
+              C 825 566.8604651162791,
+                825 566.8604651162791,
+                750 566.8604651162791"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 850.2906976744185
+              C 825 850.2906976744185,
+                825 850.2906976744185,
+                750 850.2906976744185"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 1133.7209302325582
+              C 825 1133.7209302325582,
+                825 1269.7674418604652,
+                750 1269.7674418604652"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 1224.4186046511627
+              C 825 1224.4186046511627,
+                825 1269.7674418604652,
+                750 1269.7674418604652"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 1315.1162790697674
+              C 825 1315.1162790697674,
+                825 1269.7674418604652,
+                750 1269.7674418604652"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 1405.8139534883721
+              C 825 1405.8139534883721,
+                825 1269.7674418604652,
+                750 1269.7674418604652"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 900 1587.2093023255813
+              C 825 1587.2093023255813,
+                825 1587.2093023255813,
+                750 1587.2093023255813"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 181.3953488372093
+              C 975 181.3953488372093,
+                975 566.8604651162791,
+                900 566.8604651162791"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 453.48837209302326
+              C 975 453.48837209302326,
+                975 566.8604651162791,
+                900 566.8604651162791"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 544.1860465116279
+              C 975 544.1860465116279,
+                975 566.8604651162791,
+                900 566.8604651162791"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 634.8837209302326
+              C 975 634.8837209302326,
+                975 566.8604651162791,
+                900 566.8604651162791"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 740.6976744186047
+              C 975 740.6976744186047,
+                975 566.8604651162791,
+                900 566.8604651162791"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 846.5116279069767
+              C 975 846.5116279069767,
+                975 566.8604651162791,
+                900 566.8604651162791"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 952.3255813953488
+              C 975 952.3255813953488,
+                975 566.8604651162791,
+                900 566.8604651162791"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 1133.7209302325582
+              C 975 1133.7209302325582,
+                975 1133.7209302325582,
+                900 1133.7209302325582"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 1315.1162790697674
+              C 975 1315.1162790697674,
+                975 1315.1162790697674,
+                900 1315.1162790697674"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1050 1587.2093023255813
+              C 975 1587.2093023255813,
+                975 1587.2093023255813,
+                900 1587.2093023255813"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 90.69767441860465
+              C 1125 90.69767441860465,
+                1125 181.3953488372093,
+                1050 181.3953488372093"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 181.3953488372093
+              C 1125 181.3953488372093,
+                1125 181.3953488372093,
+                1050 181.3953488372093"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 272.09302325581393
+              C 1125 272.09302325581393,
+                1125 181.3953488372093,
+                1050 181.3953488372093"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 453.48837209302326
+              C 1125 453.48837209302326,
+                1125 453.48837209302326,
+                1050 453.48837209302326"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 634.8837209302326
+              C 1125 634.8837209302326,
+                1125 634.8837209302326,
+                1050 634.8837209302326"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 816.2790697674418
+              C 1125 816.2790697674418,
+                1125 952.3255813953488,
+                1050 952.3255813953488"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 906.9767441860465
+              C 1125 906.9767441860465,
+                1125 952.3255813953488,
+                1050 952.3255813953488"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 997.6744186046511
+              C 1125 997.6744186046511,
+                1125 952.3255813953488,
+                1050 952.3255813953488"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 1088.3720930232557
+              C 1125 1088.3720930232557,
+                1125 952.3255813953488,
+                1050 952.3255813953488"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 1315.1162790697674
+              C 1125 1315.1162790697674,
+                1125 1315.1162790697674,
+                1050 1315.1162790697674"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1200 1587.2093023255813
+              C 1125 1587.2093023255813,
+                1125 1587.2093023255813,
+                1050 1587.2093023255813"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1350 90.69767441860465
+              C 1275 90.69767441860465,
+                1275 90.69767441860465,
+                1200 90.69767441860465"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1350 453.48837209302326
+              C 1275 453.48837209302326,
+                1275 453.48837209302326,
+                1200 453.48837209302326"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1500 90.69767441860465
+              C 1425 90.69767441860465,
+                1425 90.69767441860465,
+                1350 90.69767441860465"></path><path fill="none" stroke="#ccc" stroke-width="3px" d="M 1650 90.69767441860465
+              C 1575 90.69767441860465,
+                1575 90.69767441860465,
+                1500 90.69767441860465"></path><g transform="translate(50,50)"></g><g class="node" transform="translate(0, 1649.56396484375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(215, 215, 215); stroke: rgb(186, 186, 186);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">19A (B)</text></g><g class="node" transform="translate(150, 1604.215087890625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(198, 198, 198); stroke: rgb(171, 171, 171);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">20A (B.1)</text></g><g class="node" transform="translate(150, 1694.912841796875)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(137, 137, 137); stroke: rgb(119, 119, 119);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700"></text></g><g class="node" transform="translate(300, 1513.5174560546875)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(189, 189, 189); stroke: rgb(164, 164, 164);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">20B (B.1.1)</text></g><g class="node" transform="translate(300, 1604.215087890625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(69, 64, 212); stroke: rgb(60, 56, 183);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">21A (Delta, B.1.617.2)</text></g><g class="node" transform="translate(300, 1694.912841796875)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(137, 137, 137); stroke: rgb(119, 119, 119);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700"></text></g><g class="node" transform="translate(450, 1422.81982421875)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(135, 198, 127); stroke: rgb(117, 171, 110);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">21M (Omicron, B.1.1.529)</text></g><g class="node" transform="translate(450, 1513.5174560546875)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(84, 35, 186); stroke: rgb(73, 31, 161);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">20I (Alpha, B.1.1.7)</text></g><g class="node" transform="translate(450, 1604.215087890625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(137, 137, 137); stroke: rgb(119, 119, 119);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700"></text></g><g class="node" transform="translate(600, 986.3372192382812)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(189, 189, 189); stroke: rgb(164, 164, 164);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">21K (Omicron, BA.1)</text></g><g class="node" transform="translate(600, 1077.034912109375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(125, 194, 140); stroke: rgb(108, 169, 121);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">21L (Omicron, BA.2)</text></g><g class="node" transform="translate(600, 1422.81982421875)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(189, 189, 189); stroke: rgb(164, 164, 164);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">22A (BA.4)</text></g><g class="node" transform="translate(600, 1768.6046142578125)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(70, 206, 99); stroke: rgb(61, 179, 86);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">22B (BA.5)</text></g><g class="node" transform="translate(600, 1859.3023681640625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(95, 213, 114); stroke: rgb(82, 184, 99);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">25I (BA.3.2)</text></g><g class="node" transform="translate(750, 566.8604736328125)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(242, 85, 45); stroke: rgb(210, 74, 39);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">23I (BA.2.86)</text></g><g class="node" transform="translate(750, 850.2907104492188)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(246, 191, 58); stroke: rgb(213, 166, 50);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">22D (BA.2.75)</text></g><g class="node" transform="translate(750, 1269.7674560546875)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(208, 200, 75); stroke: rgb(181, 173, 65);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">22F (XBB)</text></g><g class="node" transform="translate(750, 1428.4884033203125)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(208, 200, 75); stroke: rgb(181, 173, 65);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">22C (BA.2.12.1)</text></g><g class="node" transform="translate(750, 1587.2093505859375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(165, 208, 56); stroke: rgb(143, 181, 48);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24D (XDV)</text></g><g class="node" transform="translate(750, 1768.6046142578125)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(115, 218, 129); stroke: rgb(100, 189, 112);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">22E (BQ.1)</text></g><g class="node" transform="translate(900, 566.8604736328125)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(238, 64, 41); stroke: rgb(207, 56, 35);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24A (JN.1)</text></g><g class="node" transform="translate(900, 850.2907104492188)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(237, 183, 64); stroke: rgb(206, 158, 56);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">23C (CH.1.1)</text></g><g class="node" transform="translate(900, 1133.720947265625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(218, 208, 102); stroke: rgb(189, 181, 88);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">23A (XBB.1.5)</text></g><g class="node" transform="translate(900, 1224.4185791015625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(218, 208, 102); stroke: rgb(189, 181, 88);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">23B (XBB.1.16)</text></g><g class="node" transform="translate(900, 1315.1163330078125)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(218, 208, 102); stroke: rgb(189, 181, 88);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">23D (XBB.1.9)</text></g><g class="node" transform="translate(900, 1405.81396484375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(218, 208, 102); stroke: rgb(189, 181, 88);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">23E (XBB.2.3)</text></g><g class="node" transform="translate(900, 1587.2093505859375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(185, 218, 98); stroke: rgb(160, 189, 85);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">25B (NB.1.8.1)</text></g><g class="node" transform="translate(1050, 181.39535522460938)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(175, 42, 10); stroke: rgb(152, 36, 8);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24B (JN.1.11.1)</text></g><g class="node" transform="translate(1050, 453.4883728027344)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 59, 52); stroke: rgb(227, 51, 45);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24H (LF.7)</text></g><g class="node" transform="translate(1050, 544.18603515625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 72, 67); stroke: rgb(231, 62, 58);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">24I (MV.1)</text></g><g class="node" transform="translate(1050, 634.8837280273438)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 99, 92); stroke: rgb(231, 86, 80);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">25A (LP.8.1)</text></g><g class="node" transform="translate(1050, 740.6976928710938)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 183, 175); stroke: rgb(237, 158, 152);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">25G (XFC)</text></g><g class="node" transform="translate(1050, 846.5116577148438)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 221, 216); stroke: rgb(237, 192, 187);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">25H (XFJ)</text></g><g class="node" transform="translate(1050, 952.3255615234375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(40, 101, 135); stroke: rgb(34, 88, 117);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">25C (XFG)</text></g><g class="node" transform="translate(1050, 1133.720947265625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(228, 217, 128); stroke: rgb(197, 188, 111);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">23G (XBB.1.5.70)</text></g><g class="node" transform="translate(1050, 1315.1163330078125)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(228, 217, 128); stroke: rgb(197, 188, 111);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">23F (EG.5.1)</text></g><g class="node" transform="translate(1050, 1587.2093505859375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(204, 229, 135); stroke: rgb(177, 198, 117);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">26C (PQ.16.1.1)</text></g><g class="node" transform="translate(1200, 90.69767761230469)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(194, 48, 10); stroke: rgb(169, 42, 8);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24C (KP.3)</text></g><g class="node" transform="translate(1200, 181.39535522460938)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(194, 48, 10); stroke: rgb(169, 42, 8);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">24F (XEC)</text></g><g class="node" transform="translate(1200, 272.093017578125)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(194, 48, 10); stroke: rgb(169, 42, 8);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">24G (KP.2.3)</text></g><g class="node" transform="translate(1200, 453.4883728027344)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(241, 93, 79); stroke: rgb(209, 81, 69);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">25E (PY.1)</text></g><g class="node" transform="translate(1200, 634.8837280273438)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(255, 132, 119); stroke: rgb(225, 115, 103);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">25F (NW.1.2)</text></g><g class="node" transform="translate(1200, 816.279052734375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(89, 141, 173); stroke: rgb(77, 122, 150);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26A (XFG.1.1)</text></g><g class="node" transform="translate(1200, 906.9767456054688)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(113, 161, 192); stroke: rgb(98, 140, 167);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26B (XFG.3.4.1)</text></g><g class="node" transform="translate(1200, 997.6744384765625)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(136, 183, 213); stroke: rgb(118, 158, 184);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26G (SW.2.1)</text></g><g class="node" transform="translate(1200, 1088.3720703125)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(159, 204, 233); stroke: rgb(138, 177, 202);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26H (ST.1)</text></g><g class="node" transform="translate(1200, 1315.1163330078125)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(236, 226, 152); stroke: rgb(205, 196, 132);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">23H (HK.3)</text></g><g class="node" transform="translate(1200, 1587.2093505859375)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(221, 238, 171); stroke: rgb(192, 207, 148);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26E (RK.1)</text></g><g class="node" transform="translate(1350, 90.69767761230469)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(214, 55, 9); stroke: rgb(185, 47, 7);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">24E (KP.3.1.1)</text></g><g class="node" transform="translate(1350, 453.4883728027344)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(247, 85, 75); stroke: rgb(214, 74, 65);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26D (RF.5)</text></g><g class="node" transform="translate(1500, 90.69767761230469)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(234, 61, 6); stroke: rgb(203, 53, 6);"></circle><text dy=".35em" x="-20" text-anchor="end" fill="#777" font-weight="700">25D (MC.10.2.1)</text></g><g class="node" transform="translate(1650, 90.69767761230469)"><circle class="node" r="15" cursor="pointer" style="fill: rgb(253, 69, 4); stroke: rgb(220, 60, 4);"></circle><text dy=".35em" x="20" text-anchor="start" fill="#777" font-weight="700">26F (PJ.2.1)</text></g></svg>
